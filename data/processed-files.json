@@ -534,5 +534,29 @@
     "processedAt": "2026-11-27T15:24:38.376Z",
     "storeCode": "S6107",
     "month": "Nov 2026"
+  },
+  "1uwjLdMQmkNz4gi9JoxLxxH62e7rk3TWY": {
+    "md5Checksum": "7a42253d823ff0e132b6bccc3612e324",
+    "fileName": "S3101 VIP Road.pdf",
+    "folderName": "November'26 Reports / S3101 VIP Road",
+    "processedAt": "2026-12-02T00:05:41.402Z",
+    "storeCode": "S3101",
+    "month": "Nov 2026"
+  },
+  "1Zvsh8t_9OeJ7R1jykf_nNQclI_-xRbyi": {
+    "md5Checksum": "fd83c7304737986c2f4e31a5f466333a",
+    "fileName": "S5118 JP Nagar New.pdf",
+    "folderName": "November'26 Reports / S5118 JP Nagar New",
+    "processedAt": "2026-12-02T00:05:44.194Z",
+    "storeCode": "S5118",
+    "month": "Nov 2026"
+  },
+  "1PcI2XIznwHZhDjl2a-7QMCzYEJNOFsT3": {
+    "md5Checksum": "a6a77f53fd38719cc9e8bb04bc913418",
+    "fileName": "S1126 Charminar.pdf",
+    "folderName": "November'26 Reports / S1126 Charminar",
+    "processedAt": "2026-12-02T00:05:46.195Z",
+    "storeCode": "S1126",
+    "month": "Nov 2026"
   }
 }
