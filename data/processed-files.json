@@ -574,5 +574,29 @@
     "processedAt": "2026-12-18T11:30:06.524Z",
     "storeCode": "S5114",
     "month": "Dec 2026"
+  },
+  "1UPqb5sHS3pKO1oMIo_gDOVfsIRN9P16d": {
+    "md5Checksum": "313f7b51d8d0a816e10e406508c691ca",
+    "fileName": "S5123 Mall of Asia.pdf",
+    "folderName": "December'26 Reports / S5123 Mall of Asia",
+    "processedAt": "2026-12-18T16:53:07.078Z",
+    "storeCode": "S5123",
+    "month": "Dec 2026"
+  },
+  "1MA9mrQuV0zGjn905MTKZmR_gmJRy5i1X": {
+    "md5Checksum": "d7a9288249134239cc1f6a3ac383c0db",
+    "fileName": "S1136 Sarath City Mall GF.pdf",
+    "folderName": "December'26 Reports / S1136 Sarath City Mall GF",
+    "processedAt": "2026-12-18T16:53:13.787Z",
+    "storeCode": "S1136",
+    "month": "Dec 2026"
+  },
+  "1-OgNHaNWo4H1SHWGVppR0VChsxO0BYsZ": {
+    "md5Checksum": "aa76ed4ac8b9c750d37ed3752851c887",
+    "fileName": "S5113HSR Layout.pdf",
+    "folderName": "December'26 Reports / S5113 HSR Layout",
+    "processedAt": "2026-12-18T16:53:16.543Z",
+    "storeCode": "S5113",
+    "month": "Dec 2026"
   }
 }
