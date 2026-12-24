@@ -622,5 +622,21 @@
     "processedAt": "2026-12-23T12:31:51.558Z",
     "storeCode": "S5117",
     "month": "Dec 2026"
+  },
+  "1Rs0XfRU_r6RIunJ6LLAg7RFRjBGvTRSx": {
+    "md5Checksum": "9055f1948bd11b0fec395b20134e8a6c",
+    "fileName": "S1114 Shamshabad.pdf",
+    "folderName": "December'26 Reports / S1114 Shamshabad",
+    "processedAt": "2026-12-24T12:40:49.293Z",
+    "storeCode": "S1114",
+    "month": "Dec 2026"
+  },
+  "1s5Z6txaypVoynQGuIb86SiJkz9DND3Gt": {
+    "md5Checksum": "9524d66eae9d2c3640c5b848ce3d32d2",
+    "fileName": "S3202 Tadepalli.pdf",
+    "folderName": "December'26 Reports / S3202 Tadepalli",
+    "processedAt": "2026-12-24T12:40:51.089Z",
+    "storeCode": "S3202",
+    "month": "Dec 2026"
   }
 }
