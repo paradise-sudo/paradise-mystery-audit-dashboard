@@ -638,5 +638,21 @@
     "processedAt": "2026-12-24T12:40:51.089Z",
     "storeCode": "S3202",
     "month": "Dec 2026"
+  },
+  "1M5Zci5Kfjvct2vdwoaOyom3vSitMISdQ": {
+    "md5Checksum": "3aa6eeadd6717c97e27c9432a26c0179",
+    "fileName": "S1123 Kompally.pdf",
+    "folderName": "December'26 Reports / S1123 Kompally",
+    "processedAt": "2026-12-25T12:27:34.770Z",
+    "storeCode": "S1123",
+    "month": "Dec 2026"
+  },
+  "1WDm7r1xGf9HEy2ZobxKCDeG8_GP1QyzN": {
+    "md5Checksum": "83c2905f4f25208a70d4724b72ca1a13",
+    "fileName": "S6104 Kattupakkam.pdf",
+    "folderName": "December'26 Reports / S6104 Kattupakkam",
+    "processedAt": "2026-12-25T12:27:39.366Z",
+    "storeCode": "S6104",
+    "month": "Dec 2026"
   }
 }
