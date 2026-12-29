@@ -662,5 +662,21 @@
     "processedAt": "2026-12-26T11:49:21.415Z",
     "storeCode": "S1131",
     "month": "Dec 2026"
+  },
+  "1ITHrXudPmjzJztqq5iSbNquSvMMRu88-": {
+    "md5Checksum": "3ef257071862d6c504c93cce8fc8f9e9",
+    "fileName": "S6102 LB Road.pdf",
+    "folderName": "December'26 Reports / S6102 LB Road",
+    "processedAt": "2026-12-29T13:47:31.803Z",
+    "storeCode": "S6102",
+    "month": "Dec 2026"
+  },
+  "1uQjP9HfKRKslUQ8mH3Uor4irSiw4WyVe": {
+    "md5Checksum": "69ea0f125613fa19f6bf0de97cb0352f",
+    "fileName": "S3401 Kurnool.pdf",
+    "folderName": "December'26 Reports / S3401 Kurnool",
+    "processedAt": "2026-12-29T13:47:37.944Z",
+    "storeCode": "S3401",
+    "month": "Dec 2026"
   }
 }
